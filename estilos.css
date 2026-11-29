@@ -1,5 +1,4 @@
 
-/* PALETA DE COLORES */
 :root {
     --crema: #F5E9DF;
     --rosa: #EBD4C9;
@@ -9,7 +8,6 @@
     --blanco: #FFF9F5;
 }
 
-/* CONFIGURACIÓN GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -34,7 +32,6 @@ button {
     cursor: pointer;
 }
 
-/* ENCABEZADO */
 .top-bar {
     text-align: center;
     padding: 35px 20px 20px;
@@ -60,7 +57,6 @@ button {
     letter-spacing: 2px;
 }
 
-/* BOTONES PRINCIPALES */
 nav {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -92,7 +88,6 @@ nav {
     transform: scale(0.97);
 }
 
-/* CONTENIDO PRINCIPAL */
 main {
     flex: 1;
     width: 100%;
@@ -128,7 +123,6 @@ main {
     color: var(--chocolate);
 }
 
-/* VENTANAS EMERGENTES */
 .modal {
     display: none;
     position: fixed;
@@ -170,7 +164,6 @@ main {
     }
 }
 
-/* BOTÓN CERRAR */
 .cerrar-modal {
     position: absolute;
     top: 12px;
@@ -193,7 +186,6 @@ main {
     color: white;
 }
 
-/* TEXTOS DE LAS VENTANAS */
 .modal h2 {
     font-size: 28px;
     text-align: center;
@@ -217,7 +209,6 @@ main {
     line-height: 1.8;
 }
 
-/* PRODUCTOS */
 .producto,
 .producto-card,
 .tarjeta-producto {
@@ -244,7 +235,6 @@ main {
     margin: 15px 0;
 }
 
-/* BOTONES DE COMPRA */
 #agregar-carrito,
 #finalizar-compra,
 #vaciar-carrito {
@@ -274,7 +264,6 @@ main {
     background: var(--beige);
 }
 
-/* CARRITO DE COMPRAS */
 #contador-carrito {
     background: var(--rosa);
     color: var(--oscuro);
@@ -302,7 +291,6 @@ main {
     color: var(--chocolate);
 }
 
-/* UBICACIÓN Y REDES SOCIALES */
 #ubicacion {
     text-align: center;
 }
@@ -334,7 +322,6 @@ main {
     margin: 5px;
 }
 
-/* PIE DE PÁGINA */
 footer {
     background: var(--oscuro);
     color: var(--crema);
@@ -344,7 +331,6 @@ footer {
     line-height: 1.8;
 }
 
-/* BARRA DE DESPLAZAMIENTO */
 .modal-contenido::-webkit-scrollbar {
     width: 7px;
 }
@@ -354,7 +340,6 @@ footer {
     border-radius: 10px;
 }
 
-/* ADAPTACIÓN PARA CELULARES */
 @media (max-width: 600px) {
 
     .top-bar {
@@ -418,7 +403,6 @@ footer {
     }
 }
 
-/* CONTROLES DE CANTIDAD */
 
 .controles-cantidad {
     display: flex;

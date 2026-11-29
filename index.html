@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CaneliRolls | Dale roll a tu día</title>
+
+    <link rel="icon" type="image/png" href="logo-canelirolls.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="top-bar">
+            <img src="logo-canelirolls.png"
+                 alt="Logo de CaneliRolls"
+                 class="logo">
+
+            <div>
+                <h1>CaneliRolls</h1>
+                <p class="eslogan">Dale roll a tu día.</p>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li>
+                    <button class="nav-btn" data-modal="quienes-somos">
+                        Quiénes somos
+                    </button>
+                </li>
+
+                <li>
+                    <button class="nav-btn" data-modal="productos">
+                        Mis productos
+                    </button>
+                </li>
+
+                <li>
+                    <button class="nav-btn" data-modal="ubicacion">
+                        Ubicación
+                    </button>
+                </li>
+
+                <li>
+                    <button class="nav-btn" data-modal="carrito">
+                        🛒 Carrito de compras
+                        <span id="contador-carrito">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN PRINCIPAL -->
+
+        <section id="inicio">
+            <h2>Pequeños momentos, grandes antojos.</h2>
+
+            <img src="producto.jpg"
+                 alt="Presentación de los rollitos CaneliRolls">
+
+            <p>
+                Disfruta el sabor artesanal de nuestros mini rollitos
+                de canela, acompañados de una deliciosa combinación
+                de chocolate blanco y negro.
+            </p>
+        </section>
+
+
+        <!-- VENTANA: QUIÉNES SOMOS -->
+
+        <div class="modal" id="quienes-somos">
+            <div class="modal-contenido">
+
+                <button class="cerrar-modal" aria-label="Cerrar">
+                    &times;
+                </button>
+
+                <h2>Quiénes somos</h2>
+
+                <p>
+                    Somos CaneliRolls, un emprendimiento de repostería
+                    artesanal que busca ofrecer una experiencia dulce,
+                    práctica y diferente para la comunidad universitaria.
+                </p>
+
+                <h3>Misión</h3>
+                <p>[Aquí incorporaremos la misión corporativa.]</p>
+
+                <h3>Visión</h3>
+                <p>[Aquí incorporaremos la visión corporativa.]</p>
+
+                <h3>Política de calidad</h3>
+                <p>[Aquí incorporaremos la política de calidad.]</p>
+
+                <h3>Principios</h3>
+                <p>[Aquí incorporaremos los principios.]</p>
+
+                <h3>Valores</h3>
+                <p>[Aquí incorporaremos los valores.]</p>
+
+                <h3>Objetivos corporativos</h3>
+                <p>[Aquí incorporaremos los objetivos corporativos.]</p>
+
+            </div>
+        </div>
+
+
+        <!-- VENTANA: PRODUCTOS -->
+
+        <div class="modal" id="productos">
+            <div class="modal-contenido">
+
+                <button class="cerrar-modal" aria-label="Cerrar">
+                    &times;
+                </button>
+
+                <h2>Nuestros productos</h2>
+
+                <div class="producto-card">
+
+                    <img src="producto.jpg"
+                         alt="Brocheta de mini rollitos de canela">
+
+                    <h3>CaneliRolls Original</h3>
+
+                    <p>
+                        Tres mini rollitos de canela horneados
+                        artesanalmente, decorados con chocolate
+                        blanco y negro.
+                    </p>
+
+                    <p>
+                        Presentación individual en caja personalizada
+                        con visor transparente.
+                    </p>
+
+                    <h3>Precio sugerido: $5.500 COP</h3>
+
+                    <button id="agregar-carrito">
+                        Agregar al carrito
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- VENTANA: UBICACIÓN Y CONTACTO -->
+
+        <div class="modal" id="ubicacion">
+            <div class="modal-contenido">
+
+                <button class="cerrar-modal" aria-label="Cerrar">
+                    &times;
+                </button>
+
+                <h2>Encuéntranos</h2>
+
+                <p>
+                    <strong>Ubicación:</strong>
+                    Universidad de Pamplona, sede Villa del Rosario,
+                    Norte de Santander, Colombia.
+                </p>
+
+                <h3>Contáctanos</h3>
+
+                <p>
+                    Correo: [Agregar correo del emprendimiento]
+                </p>
+
+                <p>
+                    Teléfono: [Agregar número de contacto]
+                </p>
+
+                <h3>Síguenos en nuestras redes sociales</h3>
+
+                <div class="redes-sociales">
+
+                    <a href="#" target="_blank"
+                       rel="noopener noreferrer"
+                       class="red-social">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                             alt="Facebook"
+                             class="icono">
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="#" target="_blank"
+                       rel="noopener noreferrer"
+                       class="red-social">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+                             alt="Instagram"
+                             class="icono">
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="#" target="_blank"
+                       rel="noopener noreferrer"
+                       class="red-social">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png"
+                             alt="TikTok"
+                             class="icono">
+                        <span>TikTok</span>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- VENTANA: CARRITO -->
+
+        <div class="modal" id="carrito">
+            <div class="modal-contenido">
+
+                <button class="cerrar-modal" aria-label="Cerrar">
+                    &times;
+                </button>
+
+                <h2>Tu carrito de compras</h2>
+
+                <div id="lista-carrito">
+                    <p>Tu carrito está vacío.</p>
+                </div>
+
+                <h3>
+                    Total: $<span id="total-carrito">0</span> COP
+                </h3>
+
+                <button id="vaciar-carrito">
+                    Vaciar carrito
+                </button>
+
+                <button id="finalizar-compra">
+                    Finalizar pedido
+                </button>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>CaneliRolls © 2026</p>
+        <p>Dale roll a tu día.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
